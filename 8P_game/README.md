@@ -7,7 +7,7 @@ and animates the blank tile step by step until the goal arrangement is reached.
 ## Build and Run
 
 ```bash
-gcc -std=c11 -O2 -Wall -Wextra -o 8p_solver main.c
+gcc main.c -o 8p_solver.out
 ```
 
 Any C11 compiler works; `cc` or `clang` can replace `gcc` in the command.
@@ -20,8 +20,7 @@ By default the animation pauses for one second between moves. To replay the
 solution without delays:
 
 ```bash
-gcc -std=c11 -O2 -DDELAY=0 -Wall -Wextra -o 8p_solver main.c
-./8p_solver
+./8p_solver.out
 ```
 
 ## Game Rules
