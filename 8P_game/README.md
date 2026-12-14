@@ -12,10 +12,6 @@ gcc main.c -o 8p_solver.out
 
 Any C11 compiler works; `cc` or `clang` can replace `gcc` in the command.
 
-```bash
-./8p_solver
-```
-
 By default the animation pauses for one second between moves. To replay the
 solution without delays:
 
