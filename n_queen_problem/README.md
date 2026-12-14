@@ -7,17 +7,13 @@ print the first solution, every solution, or just the solution count.
 ## Build and Run
 
 ```bash
-gcc -std=c11 -O2 -Wall -Wextra -o nqueens nqueens.c
+gcc nqueens.c -o nqueen.out
 ```
 
 Any C11 compiler works; `cc` or `clang` can replace `gcc` in the command.
 
 ```bash
-./nqueens                 # 8x8 board, stop after the first solution
-./nqueens 4 --all         # print all solutions for a 4x4 board
-./nqueens 8 --count       # print only how many solutions exist for 8x8
-./nqueens 6 --all         # board size 6, print every solution
-./nqueens --help          # show usage
+./nqueen.out
 ```
 
 Board sizes from `1` to `64` are accepted. For the standard 8×8 board there
